@@ -1,0 +1,38 @@
+student_id,name,email,department,year,section,cgpa,backlogs
+CSE001,Aarav Sharma,aarav@example.com,CSE,3,A,8.7,0
+CSE002,Ananya Reddy,ananya@example.com,CSE,3,A,9.1,0
+CSE003,Rahul Kumar,rahul@example.com,CSE,3,A,7.8,1
+CSE004,Diya Patel,diya@example.com,CSE,3,A,8.4,0
+CSE005,Vikram Singh,vikram@example.com,CSE,3,A,6.9,2
+CSE006,Meera Iyer,meera@example.com,CSE,3,A,9.4,0
+CSE007,Arjun Nair,arjun@example.com,CSE,3,A,7.2,1
+CSE008,Sneha Gupta,sneha@example.com,CSE,3,A,8.9,0
+CSE009,Karthik Rao,karthik@example.com,CSE,3,B,8.1,0
+CSE010,Priya Menon,priya@example.com,CSE,3,B,9.0,0
+CSE011,Rohan Das,rohan@example.com,CSE,3,B,7.5,1
+CSE012,Ishita Bose,ishita@example.com,CSE,3,B,8.6,0
+CSE013,Nikhil Verma,nikhil@example.com,CSE,3,B,6.8,3
+CSE014,Aditi Joshi,aditi@example.com,CSE,3,B,9.3,0
+CSE015,Sanjay Pillai,sanjay@example.com,CSE,3,B,7.9,0
+CSE016,Kavya Shah,kavya@example.com,CSE,3,B,8.2,1
+CSE017,Harsh Malhotra,harsh@example.com,CSE,3,C,8.8,0
+CSE018,Neha Kulkarni,neha@example.com,CSE,3,C,7.1,2
+CSE019,Yash Agarwal,yash@example.com,CSE,3,C,9.2,0
+CSE020,Pooja Nambiar,pooja@example.com,CSE,3,C,8.0,0
+CSE021,Manish Yadav,manish@example.com,CSE,3,C,7.4,1
+CSE022,Riya Banerjee,riya@example.com,CSE,3,C,8.5,0
+CSE023,Amit Chauhan,amit@example.com,CSE,3,C,6.6,2
+CSE024,Tanvi Deshpande,tanvi@example.com,CSE,3,C,9.5,0
+CSE025,Varun Kapoor,varun@example.com,CSE,3,A,8.3,0
+CSE026,Shreya Bhatt,shreya@example.com,CSE,3,B,7.7,1
+CSE027,Devansh Jain,devansh@example.com,CSE,3,C,8.9,0
+CSE028,Lakshmi Krishnan,lakshmi@example.com,CSE,3,A,9.0,0
+CSE029,Farhan Qureshi,farhan@example.com,CSE,3,B,7.0,2
+CSE030,Anjali Mishra,anjali@example.com,CSE,3,C,8.4,0
+CSE031,Siddharth Rao,siddharth@example.com,CSE,3,A,7.6,0
+CSE032,Nandini Iyer,nandini@example.com,CSE,3,B,8.1,1
+CSE033,,missing.name@example.com,CSE,3,A,8.0,0
+CSE034,Invalid Email,not-an-email,CSE,3,A,8.2,0
+CSE035,Out Of Range CGPA,highcgpa@example.com,CSE,3,B,12.5,0
+CSE036,Negative Backlogs,negative@example.com,CSE,3,C,7.3,-1
+CSE037,Wrong Year Value,wrongyear@example.com,CSE,year,A,8.1,0
